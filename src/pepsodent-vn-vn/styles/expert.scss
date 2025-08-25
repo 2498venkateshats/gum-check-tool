@@ -1,0 +1,78 @@
+.max-width-wrapper-analysis{
+	max-width: 900px;
+	margin: 20px auto;
+	padding: 0 20px;
+}
+.experLogo{
+    display: flex;
+    justify-content: flex-end;
+    img{
+        width: 157px;
+        aspect-ratio: 157/73;
+    }
+}
+.expertContent{
+    p{
+        height: 37px;
+        font-size: 26px;
+        top: 11.8%;
+        @media (min-width: 550px) {
+            top: 14.5%;
+        }
+        @media (min-width: 1024px) {
+            top: 17.5%;
+            font-size: 32px;
+        }
+        position: absolute;
+        color: #000752;
+        font-family: Cera Pro Medium;
+    }
+    img{
+        aspect-ratio: 794/630;
+    }
+}
+.quietContent{
+    margin-top: 140px;
+    display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+        align-items: center;
+        font-family: Cera Pro Medium;
+        @media (min-width: 1024px) {
+            margin-top: 34px;
+        }
+        h2{
+            font-size: 40px;
+            color: #000752;
+            text-align: center;
+            @media (min-width: 1024px) {
+                font-size: 60px;
+            }
+        }
+  
+            .cmp-button {
+              border-radius: 30px;
+              background: #000752;
+              text-decoration: none;
+              color: white;
+              padding: 10px 33px;
+              width: 170px;
+              margin-top: 40px;
+              @media (min-width: 992px) {
+                width: 287px;
+                border-radius: 60px;
+                padding: 21px 20px;
+                font-size: 22px;
+        
+              }
+              display: block;
+              text-align: center;
+              font-family: Cera Pro Medium;
+              font-size: 18px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: normal;
+            }
+          
+}

@@ -1,0 +1,133 @@
+.text {
+	&.heading-v2 {
+		.cmp-text {
+			h1,
+			h2{
+				color: #000752;
+				font-family: Cera Pro Medium;
+				font-size: 35px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: normal;
+				margin-top: 4rem;
+				@media (min-width: 992px) {
+					font-size: 40px;
+				}
+			}
+		}
+	}
+}
+.max-width-wrapper-analysis {
+	max-width: 900px;
+	margin: 20px auto;
+	padding: 0 20px;
+}
+.answerView {
+	margin-bottom: 25px;
+	.resultView {
+    margin-left: 2rem;
+    margin-top: 3rem;
+    border-left: 1px solid;
+    border-color: #CBCBCB;
+    color: #CBCBCB;
+    margin-bottom: 5rem;
+    p {
+    	color: #CCC;
+		font-family: Cera Pro Medium;
+			font-size: 26px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: normal;
+    	padding-top: 2rem;
+    	position: relative;
+    	padding-left: 4rem;
+    	margin: 1em 0;
+			@media (min-width: 992px) {
+				font-size: 30px;
+			}
+    	&.highlight {
+    		font-weight: 700;
+    		color: #890C58;
+	    	&:before {
+					content: "";
+			    position: absolute;
+			    top: 55%;
+			    border-radius: 50%;
+			    background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHZpZXdCb3g9IjAgMCA1NiA1NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggb3BhY2l0eT0iMC41IiBkPSJNMjggNTZDNDMuNDY0IDU2IDU2IDQzLjQ2NCA1NiAyOEM1NiAxMi41MzYgNDMuNDY0IDAgMjggMEMxMi41MzYgMCAwIDEyLjUzNiAwIDI4QzAgNDMuNDY0IDEyLjUzNiA1NiAyOCA1NloiIGZpbGw9IiNDQkNCQ0IiLz4KPHBhdGggZD0iTTI4IDQyQzM1LjczMiA0MiA0MiAzNS43MzIgNDIgMjhDNDIgMjAuMjY4IDM1LjczMiAxNCAyOCAxNEMyMC4yNjggMTQgMTQgMjAuMjY4IDE0IDI4QzE0IDM1LjczMiAyMC4yNjggNDIgMjggNDJaIiBmaWxsPSIjODkwQzU4IiBzdHJva2U9IiNDQkNCQ0IiLz4KPC9zdmc+Cg==') no-repeat;
+			    background-size: cover;
+			    width: 43px;
+			    height: 43px;
+				left: -23px;
+			    transform: translate(0, -25%);
+			    background-color: #CCC;
+			    @media (min-width: 992px) {
+						width: 56px;
+						height: 56px;
+						left: -30px;
+			    }
+	    	}
+    	}
+    }
+	}
+	.resultButton{
+		margin-top: 100px;
+	}
+	
+	.descriptionView {
+		.highlight1 {
+	    border: 1px solid #880a57;
+	    width: 100%;
+	    color: #880a57;
+	    padding: 5px 25px;
+	    border-radius: 20px;
+	    text-align: center;
+	    color: #890C58;
+			text-align: center;
+			font-family: Cera Pro Medium;
+			font-size: 26px;
+			font-style: normal;
+			font-weight: 700;
+			line-height: normal;
+			margin: 15px 0 10px;
+			@media (min-width: 992px) {
+				font-size: 29px;
+			}
+		}	
+		.detailed-desciption {
+			h2 {
+				color: #890C58;
+				font-family: Cera Pro Medium;
+				font-style: normal;
+				font-weight: 700;
+				line-height: normal;
+				font-size: 26px;
+				margin: 0;
+        padding: 20px 0 10px;
+				@media (min-width: 992px) {
+					font-size: 30px;
+				}
+			}
+			p {
+				color: #000752;
+				font-family: Cera Pro Medium;
+				font-size: 25px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 32px; 
+        margin: 0;
+        padding-bottom: 10px;
+				@media (min-width: 992px) {
+					font-size: 30px;
+					line-height: 39px;
+				}
+			}
+		}
+	}
+	.descriptionButton{
+		margin-top: 70px;
+	}
+}
+
+.hide {
+    display: none;
+}

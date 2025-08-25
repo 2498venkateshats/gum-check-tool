@@ -1,0 +1,517 @@
+$blue-color: #000652;
+$pink-color:#880a57;
+$light-blue: #4169E1;
+.poster-teaser {
+  
+  @media (min-width: 1024px) {
+    .cmp-teaser {
+      width: 100%;
+      display: flex;
+     gap: 66px;
+    }
+  }
+
+  .cmp-teaser__image {
+    z-index: 0;
+    position: relative;
+
+    @media (min-width: 1024px) {
+      width: 50%;
+    }
+
+    img {
+      position: relative;
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+      // @media (min-width: 1280px) {
+      //   height: 92vh;
+      // }
+    }
+  }
+
+  .cmp-teaser__content {
+    position: relative;
+    display: flex;
+  
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+
+    @media (min-width: 1280px) {
+      gap: 20px;
+    }
+    @media (min-width: 1024px) {
+      width: 50%;
+    }
+
+    .cmp-teaser__title {
+    
+      color: $blue-color;
+      text-align: center;
+      font-family: Cera Pro;
+      font-weight: 500;
+      font-weight: 400;
+      line-height: 23px;
+      @media (min-width: 1024px) {
+        margin-top: 24px;
+        font-size: 4.2rem;
+        line-height: 40px;
+        padding-right: 60px;
+      }
+      @media (min-width: 1280px) {
+        margin-top: 148px;
+        font-size: 5.2rem;
+        color: $blue-color;
+        line-height: 56px;
+       padding-right: 60px;
+       font-family: Cera Pro Medium;
+        letter-spacing: -0.48px;
+      }
+      @media (max-width: 1023px) {
+        width: 330px;
+        position: absolute;
+        font-size: 22px;
+        top:-60%;
+      }
+    }
+
+    .cmp-teaser__disclaimer-container {
+      font-size: 2.4rem;
+      color: $blue-color;
+      letter-spacing: -0.48px;
+      margin-top: 53px;
+      font-family: Cera Pro Medium;
+      @media (max-width: 992px) {
+        font-size: 1.6rem;
+      margin-top: 20px;
+      width: 190px;
+  
+      }
+    }
+
+    .cmp-teaser__action-container {
+      margin-top: 9px;
+      @media (min-width: 1024px) {
+        margin-top: 200px;
+
+      }
+
+      .cmp-teaser__action-link {
+        width: 195px;
+        border-radius: 50px;
+        border: none;
+        font-size: 2.4rem;
+        background-color: $pink-color;
+        color: #fff;
+        font-family: Cera Pro Medium;
+        @media (min-width: 1024px) {
+      width: 321px;
+      height: 69px;
+      font-size: 3rem;
+
+        }
+        &:focus-within {
+          outline: 2px solid $light-blue; /* Keyboard focus */
+        }
+      }
+    }
+  }
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.overlay-content {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+
+}
+
+.overlay-text {
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Cera Pro Medium;
+  .firstViewMobile
+  {
+     p{
+      color: #000752;
+    display: block;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 3.5rem;
+    line-height: 4.2rem;
+    font-family: Cera Pro Medium;
+    color:$blue-color;
+    font-weight: 700;
+    @media (min-width: 1024px) {
+      display: none;
+      font-size: 3rem;
+    }
+   
+  }
+  .pinkText{
+    color: $pink-color;
+  }
+}
+  .firstViewDesktop
+  { 
+   
+    p{
+    display: none;
+    @media (min-width: 1024px) {
+      color: #000752;
+      display: block;
+      font-size: 6rem;
+      line-height: 7rem;
+      font-family: Cera Pro Medium;
+      font-weight: 700;
+    }
+  }
+  .pinkText{
+    color: $pink-color;
+    font-family: Cera Pro Medium;
+  }
+}
+  .first
+  {
+    border: 3px solid; 
+    border-image-source: linear-gradient(to right, #7C7F80, #FFFFFF,#7C7F80); 
+    border-image-slice: 1; 
+    padding: 20px;
+    display: inline-block;
+  .secondView{
+    @media screen and (min-width: 1024px) {
+      display: none;
+    }
+   
+     p{
+    font-size: 2.4rem;
+    font-family: Cera Pro Medium;
+    line-height: 29px;
+  }
+}
+ .secondViewDesktop{
+      display: none;
+      @media screen and (min-width: 1024px) {
+        display: block;
+        p{
+          font-size: 4rem;
+          line-height: 4.8rem;
+          font-family: Cera Pro Medium;
+          color: #000752;
+        }
+      }
+      .darkBlue{
+        font-family: Cera Pro Medium;
+        color: #000752;
+        font-family: Cera Pro Medium;
+        font-weight: 700;
+      }
+}
+}
+  .pinkText{
+    color: $pink-color;
+    font-family: Cera Pro Medium;
+    font-weight: 700;
+  }
+ 
+}
+
+.formContainer{
+  margin: 50px 0;
+  padding: 0 25px;
+  @media (min-width: 1024px) {
+    margin: 100px  auto;
+    max-width: 1200px;
+    // padding: 0px;
+    // padding: 0 25px;
+  
+  }
+  h1 {
+    font-family: Cera Pro Medium;
+    color: $blue-color;
+    font-size: 2.5rem;
+    @media (min-width: 1024px) {
+      font-size: 3.6rem;
+    }
+  }
+
+  .formsection {
+    // width: 100%;
+    // display: flex;
+    // align-items: center;
+    // flex-direction: column;
+    margin-top: 10px;
+    @media (min-width: 1024px) {
+      // padding: 0 10px;
+    max-width: 1200px;
+    margin: 20px auto 0px auto;
+    }
+   
+    .inputstyle {
+
+      input {
+        font-family: Cera Pro Medium;
+        border: none;
+        border-bottom: 2px solid;
+        border-color: #B3B0B0;
+        padding-bottom: 10px;
+        width: 100%;
+        margin-top: 46px;
+        font-size: 17.5px;
+        @media (min-width: 1024px) {
+          font-size: 2.2rem;
+        }
+      }
+
+    }
+
+    .error-text {
+      position: absolute;
+      min-width: 20px;
+      color: red;
+    }
+.question-container
+{ 
+  @media (min-width: 1024px) {
+display: flex;
+gap: 20px;
+}
+
+    .gender-container {
+      margin-top: 47px;
+      display: flex;
+      gap: 1rem;
+      gap: 1.5rem;
+      font-family: Cera Pro Medium;
+      @media (min-width: 1024px) {
+        margin-top: 67px;
+      }
+      
+      label {
+        display: flex;
+        align-items: center;
+        color: #B3B0B0;
+        justify-content: center;
+        font-family: Cera Pro Medium;
+        width: 189px;
+        border: 2px solid transparent; 
+        background-image: linear-gradient(white, white), radial-gradient(circle at top left, #8d8d8d, #fff,#8d8d8d);
+        //background-image: linear-gradient(90deg, #8d8d8d,#fff, #8d8d8d);
+        background-clip: content-box, border-box;
+        background-origin: border-box;
+        border-radius: 40px;
+        position: relative;
+        transition: border-color 0.3s;
+        user-select: none;
+        @media (min-width: 1024px) {
+          width:210px;
+          height:60px; 
+        }
+        span{
+          padding: 0.5rem 1rem;
+        }
+
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+
+        &:hover {
+          border-color: none // Change border color on hover
+        }
+
+        &:has(input[type="radio"]:checked) {
+          border-color: none;
+          background: $blue-color;
+          color: white;
+
+        }
+      }
+    }
+
+    .age-container {
+      font-family: Cera Pro Medium;
+      margin-top: 22px;
+      display: flex;
+      gap: 1rem;
+      @media (min-width: 1024px) {
+        margin-top: 50px;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        justify-content: center;
+        font-family: Cera Pro Medium;
+        color: #B3B0B0;
+        cursor: pointer;
+        width:122px;
+        padding: 0px;
+        border: 2px solid transparent; 
+        background-image: linear-gradient(white, white), radial-gradient(circle at top left, #8d8d8d, #fff,#8d8d8d);
+        //background-image: linear-gradient(90deg, #8d8d8d,#fff, #8d8d8d);
+        background-clip: content-box, border-box;
+        background-origin: border-box;
+        border-radius: 40px;
+        position: relative;
+        transition: border-color 0.3s;
+        user-select: none;
+        span{
+          padding: 0.5rem 1rem;
+        }
+
+        @media (min-width: 1024px) {
+          width: 137px;
+          height: 59px;
+        }
+
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+        &:hover {
+          border-color: none; // Change border color on hover
+        }
+
+        &:has(input[type="radio"]:checked) {
+          border-color: none;
+          background: $blue-color;
+          color: white;
+        }
+      }
+    }
+
+    .input-checkbox {
+      display: flex;
+      font-size: 1.4rem;
+      color:#B3B0B0;
+      font-weight: 400;
+      line-height: 16px;
+    padding-top: 57px;
+      @media (max-width: 1024px) {
+        margin: 0 10px;
+        padding-top: 20px;
+       
+      }
+
+      @media (min-width: 1024px) {
+        width: 100%;
+      }
+      p 
+      {
+        display: flex;
+        gap: 18px;
+        label p{
+         margin: 0;
+        }
+      .margin-top{
+        margin-top: 16px;
+      }
+      input[type="checkbox"] {
+        position: relative;
+        border: 2px solid #000;
+        border-radius: 2px;
+        background: none;
+        cursor: pointer;
+        line-height: 0;
+        margin: 0px;
+        outline: 0;
+        padding: 0 !important;
+        vertical-align: text-top;
+        height: 20px;
+        width: 28px;
+        margin-top: 2px;
+        &:hover {
+          opacity: 1;
+        }
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          color: $blue-color;
+          right: 50%;
+          top: 50%;
+          width: 4px;
+          height: 10px;
+          border: solid #fff;
+          border-width: 0 2px 2px 0;
+          margin: -1px -1px 0 -1px;
+          transform: rotate(45deg) translate(-50%, -50%);
+          z-index: 2;
+          opacity: 0;
+        }
+
+        &:checked {
+          background-color:$blue-color;
+          opacity: 1;
+        }
+
+        &:checked {
+          &::before {
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+  }
+}
+
+  .button-link {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+   gap: 1rem;
+   @media (min-width: 1024px) {
+    justify-content: center;
+    gap: 325px;
+    margin-top: 88px;
+   }
+    button[type="button"] {
+      width: 189px;
+      height: 42px;
+      font-family: Cera Pro Medium;
+      border-radius: 20px;
+      height: 35px;
+      background-color: $blue-color;
+      color: white;
+      @media (min-width: 1024px) {
+        width: 287px;
+        height: 6.8rem;
+        border-radius: 60px;
+      }
+    }
+
+  }
+}

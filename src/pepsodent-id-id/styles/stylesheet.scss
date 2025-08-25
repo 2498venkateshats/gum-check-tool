@@ -1,0 +1,734 @@
+$blue-color: #000652;
+$pink-color:#880a57;
+$light-blue: #4169E1;
+.poster-teaser {
+  .logoImage {
+    display: none;
+    // @media (min-width: 1024px){
+    display: block;
+    right: 2.5rem;
+    font-size: 4rem;
+    color: black;
+
+    img {
+
+      position: absolute;
+      z-index: 50;
+      width: 15.4375rem;
+      height: 5.3125rem;
+      right: 0.625rem;
+      top: 140px;
+    
+      @media (min-width: 1024px) {
+        top: 110px;
+        right: 1.625rem;
+      }
+    }
+  }
+
+
+
+  @media (min-width: 1024px) {
+    .cmp-teaser {
+      width: 100%;
+      display: flex;
+
+    }
+  }
+
+  .cmp-teaser__image {
+    z-index: 0;
+    position: relative;
+
+    @media (min-width: 1024px) {
+      width: 50%;
+    }
+
+    img {
+      position: relative;
+      object-fit: cover;
+      width: 100%;
+      // @media (min-width: 1280px) {
+      //   height: 92vh;
+      // }
+    }
+  }
+
+  .cmp-teaser__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+
+    @media (min-width: 1280px) {
+     
+      gap: 50px;
+    }
+    @media (min-width: 1024px) {
+      width: 50%;
+    }
+
+    .cmp-teaser__title {
+    
+      color: $blue-color;
+      text-align: center;
+      font-family: Cera Pro Bold;
+      font-weight: 400;
+      @media (min-width: 1024px) {
+        font-size: 2.2rem;
+        padding: 0px 18%;
+      }
+      @media (min-width: 1280px) {
+        font-size: 3.2rem;
+        color: $blue-color;
+        padding: 0px 18%;
+        font-family: Cera Pro Bold;
+      }
+      @media (max-width: 1023px) {
+        width: 290px;
+        position: absolute;
+        font-size: 2.4rem;
+        top:-60%;
+      }
+    }
+
+    .cmp-teaser__disclaimer-container {
+      font-size: 1.6rem;
+      color: $blue-color;
+      font-family: Cera Pro Medium;
+      @media (max-width: 1024px) {
+      margin-top: 30px;
+      }
+    }
+
+    .cmp-teaser__action-container {
+      margin-top: 20px;
+      @media (min-width: 1024px) {
+        margin-top: 200px;
+
+      }
+
+      .cmp-teaser__action-link {
+        width: 210px;
+        border-radius: 50px;
+        border: none;
+        font-size: 2.4rem;
+        background-color: $pink-color;
+        color: #fff;
+        font-family: Cera Pro Medium;
+        &:focus-within {
+          outline: 2px solid $light-blue; /* Keyboard focus */
+        }
+      }
+    }
+  }
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.overlay-content {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+
+}
+
+.overlay-text {
+  text-align: center;
+  margin-bottom: 20px;
+  div p{
+    font-size: 2rem;
+    line-height: 1rem;
+    font-family: Cera Pro Medium;
+    color:$blue-color;
+    @media (min-width: 1024px) {
+      font-size: 3rem;
+    }
+  }
+  .pinkText{
+    color: $pink-color;
+  }
+  .darkBlue{
+    font-family: Cera Pro bold;
+  }
+}
+
+.container1 {
+  margin: 50px 0;
+  padding: 0 16px;
+  @media (min-width: 767px) {
+    margin: 100px 0px;
+    padding: 0 30px;
+    max-width: 1200px;
+  
+  }
+  @media (min-width: 1024px) {
+    width: 800px;
+  }
+  h1 {
+    font-family: Cera Pro Bold;
+    color: $blue-color;
+
+    font-size: 3rem;
+    margin-bottom: 50px;
+
+  }
+
+  .formsection {
+    // width: 100%;
+    // display: flex;
+    // align-items: center;
+    // flex-direction: column;
+
+    .inputstyle {
+
+      input {
+        font-family: Cera Pro Medium;
+        border: none;
+        border-bottom: 1px solid;
+        padding-bottom: 20px;
+        width: 90%;
+        margin-top: 20px;
+
+        @media (min-width: 1024px) {
+          width: 500px;
+        }
+      }
+
+    }
+
+    .error-text {
+      position: absolute;
+      min-width: 20px;
+      color: red;
+    }
+
+    .gender-container {
+      margin-top: 40px;
+      display: flex;
+      gap: 1.5rem;
+      font-family: Cera Pro Medium;
+
+      label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Cera Pro Medium;
+        border: 2px solid #ccc;
+        cursor: pointer;
+        width: 130px;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        transition: border-color 0.3s, background-color 0.3s;
+        user-select: none;
+        color: $blue-color;
+
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+
+        &:hover {
+          border-color: none // Change border color on hover
+        }
+
+        &:has(input[type="radio"]:checked) {
+          border-color: none;
+          background-color: $blue-color;
+          color: white;
+
+        }
+      }
+    }
+
+    .age-container {
+      font-family: Cera Pro Medium;
+      margin-top: 40px;
+      display: flex;
+      gap: 1rem;
+
+      label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Cera Pro Medium;
+        color: $blue-color;
+        cursor: pointer;
+        width:108px;
+        padding: 0.5rem 1rem;
+        border: 2px solid #ccc;
+        border-radius: 20px;
+        transition: border-color 0.3s,
+        background-color 0.3s;
+        user-select: none;
+
+        @media (min-width: 1024px) {
+          width: 130px;
+        }
+
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+        &:hover {
+          border-color: none; // Change border color on hover
+        }
+
+        &:has(input[type="radio"]:checked) {
+          border-color: none;
+          background-color: $blue-color;
+          color: white;
+        }
+      }
+    }
+
+    .input-checkbox {
+      display: flex;
+      font-size: 1.4rem;
+      color:#bebebe;
+      padding-top: 20px;
+      @media (max-width: 1024px) {
+        margin: 0 10px;
+       
+      }
+
+      @media (min-width: 1024px) {
+        width: 100%;
+      }
+      p input[type="checkbox"] {
+        position: relative;
+        border: 2px solid #000;
+        border-radius: 2px;
+        background: none;
+        cursor: pointer;
+        line-height: 0;
+        margin: 0 0.6em 0 0;
+        outline: 0;
+        padding: 0 !important;
+        vertical-align: text-top;
+        height: 20px;
+        width: 20px;
+
+        &:hover {
+          opacity: 1;
+        }
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          color: $blue-color;
+          right: 50%;
+          top: 50%;
+          width: 4px;
+          height: 10px;
+          border: solid #fff;
+          border-width: 0 2px 2px 0;
+          margin: -1px -1px 0 -1px;
+          transform: rotate(45deg) translate(-50%, -50%);
+          z-index: 2;
+          opacity: 0;
+        }
+
+        &:checked {
+          background-color:$blue-color;
+          opacity: 1;
+        }
+
+        &:checked {
+          &::before {
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+
+  .button-link {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+
+    button[type="button"] {
+      width: 120px;
+      font-family: Cera Pro Medium;
+      border-radius: 20px;
+      height: 35px;
+    }
+
+  }
+}
+
+.qa-view {
+  width: 100%;
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column-reverse;
+  @media (min-width: 1024px) {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 0;
+  }
+
+  //  margin-top: 20px;
+
+  div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    img {
+      object-fit: cover;
+      @media (min-width: 1280px) {
+        // height: 92vh;
+        aspect-ratio: 17/18;
+      }
+    }
+
+
+    h2 {
+      font-weight: 400;
+      font-family: Cera Pro Bold;
+      padding-top: 5rem;
+      color: $blue-color;
+      @media (max-width: 1024px) {
+        padding-bottom: 8rem;
+      }
+      
+    }
+    
+    p {
+      color: $blue-color;
+      padding: 0 5px;
+      font-weight: 400;
+      font-family: Cera Pro Medium;
+      @media (max-width: 1024px) {
+        padding-bottom: 8rem;
+      }
+     
+      @media (min-width: 1024px) {
+        font-family: Cera Pro Medium;
+        font-weight: 400;
+        font-size: 3.2rem;
+        color: $blue-color;
+        max-width: 500px;
+        line-height: 1.2;
+      }
+    }
+
+    .options {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      font-family: Cera Pro Medium;
+      padding-bottom: 5rem;
+      @media (min-width: 1800px) {
+        padding-bottom: 15rem;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        width: 130px;
+        padding: 0.5rem 1rem;
+        // border: 2px solid #ccc;
+        border-radius: 2.25rem;
+        background-color: $blue-color;
+        color: #fff;
+        user-select: none;
+
+        input[type="radio"] {
+          position: absolute;
+          opacity: 0;
+        }
+        &:focus-within {
+          outline: 2px solid $blue-color; /* Keyboard focus */
+        }
+
+        &:has(input[type="radio"]:checked) {
+          background-color: #f0f8ff;
+        }
+      }
+    }
+  }
+}
+
+.answerView {
+
+  @media (min-width: 768px) {
+
+    margin-top: 4rem;
+  }
+
+  h1 {
+    margin-left: 4rem;
+    font-size: 4rem;
+    font-family: Cera Pro bold;
+    color: $blue-color;
+  }
+
+  .resultView {
+    margin-left: 4rem;
+    margin-top: 5rem;
+    border-left: 1px solid;
+    padding-left: 3rem;
+    border-color: #cacaca;
+    color: #cacaca;
+   
+
+    p {
+      padding-top: 2rem;
+      position: relative;
+    }
+  }
+
+  .descriptionView {
+    margin-left: 4rem;
+
+  }
+
+  .highlight {
+    font-weight: bold;
+    color: $pink-color;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -4.2rem;
+      top: 2.2rem;
+      width: 1rem;
+      height: 1rem;
+      border: 12px solid $pink-color;
+      border-radius: 50%;
+      background-color: $pink-color;
+    }
+
+    .hide {
+      display: none;
+    }
+  }
+
+  .highlight1 {
+    border: 1px solid $pink-color;
+    text-transform: uppercase;
+    width: 300px;
+    color: $pink-color;
+    padding: 5px;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  .descriptionText1 {
+    font-size: 2.4rem;
+    color: $pink-color;
+    font-family: Cera Pro Bold;
+    margin-top: 100px;
+    width: 300px;
+  }
+
+  .descriptionText2 {
+    font-size: 1.6rem;
+    color: $blue-color;
+    font-family: Cera Pro medium;
+    margin-top: 20px;
+    width: 300px;
+  }
+
+  .descriptionText3 {
+    font-size: 1.6rem;
+    color: $blue-color;
+    font-family: Cera Pro medium;
+    margin-top: 20px;
+    width: 300px;
+    .span1{
+      font-family: Cera Pro bold;
+    }
+    .span2{
+      color: $pink-color;
+      font-family: Cera Pro bold;
+    }
+  }
+
+  .answerButton {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+    padding: 0 30px;
+    button {
+      width: 160px;
+      border: 1px solid;
+      border-radius: 20px;
+      background-color: $blue-color;
+      height: 4rem;
+      color: white;
+    }
+  }
+}
+
+.resultPageView {
+  position: relative;
+
+  div {
+    .logoImage {
+      display: none;
+      // @media (min-width: 1024px){
+      display: block;
+      right: 2.5rem;
+      
+      img {
+
+        position: absolute;
+        z-index: 50;
+        width: 9.4375rem;
+        height: 3.3125rem;
+        right: 0.625rem;
+        top: 0px;
+
+        @media (min-width: 1024px) {
+
+          right: 1.625rem;
+        }
+      }
+    }
+  }
+  @media (min-width: 767px) {
+
+    margin: 50px auto;
+  }
+  @media (min-width: 1024px) {
+    display: flex;
+    margin:0px 50px;
+  }
+
+
+  .resDes {
+    display: flex;
+    flex-direction: column;
+    gap:50%;
+
+    div {
+      padding: 0 4%;
+      
+      @media (min-width: 1240px) {
+        
+      }
+
+      h2 {
+        font-size: 3rem;
+        color: $blue-color;
+        font-family: Cera Pro Bold;
+        @media (max-width: 767px) {
+          width: 40%;
+          font-size: 1.5rem;
+        }
+      }
+     .Untuk{
+      color: $blue-color;
+     }
+      p {
+        font-size: 2.4rem;
+        color: $pink-color;
+        @media (max-width: 767px) {
+          font-size: 1.6rem;
+        }
+      }
+    }
+  }
+
+  div {
+.twoButtons{
+  @media (max-width: 1024px) {
+  display: flex;
+      flex-direction: column;
+      align-content: flex-end;
+      justify-content: space-between;
+      align-items: flex-end;
+  }
+
+    button {
+      width: 200px;
+      border-radius: 20px;
+      background-color: $blue-color;
+      color: white;
+      margin-bottom: 20px;
+      padding: 6px 0;
+      font-size: 14px;
+    }
+  }
+  }
+}
+
+.disabled-button {
+  background-color: #cccccc;
+  color: white;
+
+}
+
+.next-button {
+  background-color: $blue-color;
+  color: white;
+}
+
+.qa-view div.options div:nth-child(2) label {
+  background-color: #cacaca;
+}
+
+.descriptionText4 {
+  margin-top: 100px;
+  width: 300px;
+  font-size: 1.6rem;
+  color: #cacaca;
+
+  @media (min-width: 1024px) {
+    width: 625px;
+  }
+}
+
+.pepsodentImg {
+  @media (max-width: 1025px) {
+
+   display: none;
+   aspect-ratio: 64/71 ;
+  }
+}
+.pepsodentImgMobile{
+  @media (min-width: 1025px) {
+
+    display: none;
+   }
+}
